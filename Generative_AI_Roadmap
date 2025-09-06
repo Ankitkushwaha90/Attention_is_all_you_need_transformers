@@ -1,0 +1,59 @@
+```bash
+
+[Start]
+    |
+    v
+[Artificial Neural Networks (ANN)]
+    |
+    +----> [Feedforward Neural Networks]
+    |       |
+    |       +----> [Perceptron]
+    |       +----> [Multilayer Perceptron]
+    |
+    +----> [Convolutional Neural Networks (CNN)]
+    |       |
+    |       +----> [LeNet]
+    |       +----> [AlexNet]
+    |       +----> [VGG]
+    |
+    +----> [Recurrent Neural Networks (RNN)]
+    |       |
+    |       +----> [LSTM]
+    |       +----> [GRU]
+    |
+    +----> [Reinforcement Learning (RL)]
+    |       |
+    |       +----> [Q-Learning]
+    |       +----> [Deep Q-Networks (DQN)]
+    |
+    +----> [Generative Adversarial Networks (GAN)]
+    |       |
+    |       +----> [DCGAN]
+    |       +----> [CycleGAN]
+    |
+    v
+[Transformers]
+    |
+    +----> [Encoder-Decoder Architecture]
+    |       |
+    |       +----> [Original Transformer]
+    |       +----> [BERT (Bidirectional Encoder)]
+    |
+    +----> [Variants]
+    |       |
+    |       +----> [GPT (Generative Pre-trained Transformer)]
+    |       +----> [T5 (Text-To-Text Transfer Transformer)]
+    |       +----> [RoBERTa]
+    |       +----> [ALBERT]
+    |
+    +----> [Important Topics]
+    |       |
+    |       +----> [Self-Attention Mechanism]
+    |       +----> [Multi-Head Attention]
+    |       +----> [Positional Encoding]
+    |       +----> [Layer Normalization]
+    |       +----> [Feedforward Networks]
+    |
+    v
+[End]
+```
